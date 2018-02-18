@@ -1,1 +1,1 @@
-[Github의 소스코드 이용법](https://github.com/Fluxus-M/Android-Tutorials/wiki/Github%EC%9D%98-%EC%86%8C%EC%8A%A4%EC%BD%94%EB%93%9C-%EC%9D%B4%EC%9A%A9%EB%B2%95)
+* [Github의 소스코드 이용법](https://github.com/Fluxus-M/Android-Tutorials/wiki/Github%EC%9D%98-%EC%86%8C%EC%8A%A4%EC%BD%94%EB%93%9C-%EC%9D%B4%EC%9A%A9%EB%B2%95)
