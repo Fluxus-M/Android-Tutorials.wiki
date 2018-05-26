@@ -19,7 +19,7 @@
 
 [![image14.png](https://s26.postimg.cc/p7cfvictl/image14.png)](https://postimg.cc/image/3xotknwit/)
 
-64비트 버전의 JDK는 C드라이브의 Program Files > JAVA 폴더 안의  jdk(다운받은 버전) 폴더에 존재한다.  아래 창의 주소를 복사하신뒤에 [새 시스템 변수] 에 붙여넣는다. 
+64비트 버전의 JDK는 C드라이브의 Program Files > JAVA 폴더 안의  jdk(다운받은 버전) 폴더에 존재한다.  아래 창의 주소를 복사한 후 [새 시스템 변수] 에 붙여넣는다. 
 
 [![image10.png](https://s26.postimg.cc/di8g7kgq1/image10.png)](https://postimg.cc/image/6f0krybad/)
 
@@ -35,7 +35,7 @@
 
 [![image12.png](https://s26.postimg.cc/nsav6sjg9/image12.png)](https://postimg.cc/image/b0wp0a9o5/)
 
-이후 66페이지부터는 책과 같이 진행하시면 된다.
+이후 66페이지부터는 책과 같이 진행하면 된다.
 
 
 
